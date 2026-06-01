@@ -1,0 +1,22 @@
+{
+  "version": "2",
+  "kind": "visman",
+  "id": "zz-q-cli-smoketest",
+  "name": "ZZ Q CLI Smoketest",
+  "description": "Temporary q marketplace CLI publish smoke test — safe to delete.",
+  "category": "visman-scene",
+  "author": "ask-q-ai",
+  "tags": [
+    "q-visman"
+  ],
+  "entry": {
+    "path": "scene.yaml",
+    "type": "visman-scene"
+  },
+  "sources": [
+    {
+      "path": "scene.yaml",
+      "type": "visman-scene"
+    }
+  ]
+}
