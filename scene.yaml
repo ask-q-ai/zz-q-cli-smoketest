@@ -1,1 +1,16 @@
-objects: []
+name: "Sky"
+viewport:
+  width: 400
+  height: 300
+objects:
+  - id: sky
+    context: canvas
+    type: rectangle
+    position:
+      x: 0
+      y: 0
+    size:
+      width: 400
+      height: 150
+    style:
+      fillStyle: "#87CEEB"
